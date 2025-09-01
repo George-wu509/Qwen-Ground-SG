@@ -1,0 +1,27 @@
+This file is used by setup.py and can also be used for pip installation.
+Core ML/AI
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+transformers>=4.40.0
+accelerate
+sentencepiece
+timm
+
+Computer Vision
+opencv-python-headless
+numpy
+supervision>=0.16.0
+Pillow
+matplotlib
+
+Grounded SAM & Dependencies
+Note: These often have specific compilation requirements.
+It's recommended to install them according to their official repositories.
+groundingdino-py
+segment-anything
+
+Utilities
+pyyaml
+tqdm
+networkx
