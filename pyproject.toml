@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qwen-ground-sg"
+version = "0.1.0"
+authors = [
+  { name="George Wu", email="your.email@example.com" },
+]
+description = "A Multi-Modal Library for Enhanced Visual Understanding with Qwen2-VL and Grounded SAM."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+# Core runtime dependencies
+dependencies = [
+    "torch>=2.1.0",
+    "torchvision>=0.16.0",
+    "torchaudio>=0.16.0",
+    "transformers>=4.40.0",
+    "accelerate",
+    "sentencepiece",
+    "timm",
+    "opencv-python-headless",
+    "numpy",
+    "supervision>=0.16.0",
+    "Pillow",
+    "matplotlib",
+    "networkx",
+    "pyyaml",
+    "tqdm",
+    "groundingdino-py",
+    "segment-anything",
+]
+
+[project.urls]
+Homepage = "https://github.com/George-wu509/Qwen-Ground-SG"
+"Bug Tracker" = "https://github.com/George-wu509/Qwen-Ground-SG/issues"
