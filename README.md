@@ -1,4 +1,4 @@
-# Qwen-Ground-SG: A Multi-Modal Library for Scene Graph-Enhanced Visual 
+# Qwen-Ground-SG: Vision-language model based Visual Understanding and Scene Graph Generation Framework 
 
 
 Qwen-Ground-SG is a state-of-the-art Python library that fuses the power of a Vision-Language Model (Qwen2-VL) with the precision of Grounded Segment-Anything (Grounded SAM). It pioneers a novel pipeline that generates dynamic Scene Graphs from visual data to dramatically enhance the model's contextual awareness and reasoning capabilities. This framework provides a unified solution for advanced, high-fidelity image and video analysis.
